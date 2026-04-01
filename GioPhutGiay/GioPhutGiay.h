@@ -1,5 +1,5 @@
-#ifndef GioPhutGiay_H
-#define GioPhutGiay_H
+#ifndef GIOPHUTGIAY_H
+#define GIOPHUTGIAY_H
 
 class GioPhutGiay
 {
